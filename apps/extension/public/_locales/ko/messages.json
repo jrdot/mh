@@ -1,0 +1,4 @@
+{
+  "appName": { "message": "주문모아 (가칭)" },
+  "appDescription": { "message": "쇼핑몰 주문·구매 내역을 모아 파일, Notion, Google Sheets로 내보냄" }
+}

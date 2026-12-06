@@ -1,0 +1,13 @@
+/* Penpot 토큰 export(B8) 결과로 교체함 */
+:root {
+  --color-bg: #ffffff;
+  --color-fg: #111111;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', 'Noto Sans KR', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+}

@@ -1,0 +1,4 @@
+{
+  "appName": { "message": "OrderMoa (working title)" },
+  "appDescription": { "message": "Collect your shopping order history and export it to files, Notion, or Google Sheets." }
+}

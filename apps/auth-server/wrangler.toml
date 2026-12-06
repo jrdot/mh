@@ -1,0 +1,5 @@
+name = "ordermoa-auth"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# NOTION_CLIENT_ID, NOTION_CLIENT_SECRET, ALLOWED_ORIGIN 은 `wrangler secret put`으로 설정함
